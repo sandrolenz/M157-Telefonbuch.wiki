@@ -18,3 +18,23 @@ function change() {
 Tryit: https://www.w3schools.com/code/tryit.asp?filename=GUZ1C6SAMN7N
 
 ---
+
+## 2. Use GetElementByID in php
+
+```php
+<?php   $searchTermHTML = '<p id="searchTerm" style="display: none;">Fisher</p>';
+        echo $searchTermHTML; 
+?>
+
+<?php
+        $domdoc = new DomDocument;
+        $domdoc->validateOnParse = true;
+        $domdoc->loadHTML($searchTermHTML);
+
+        $searchTerm = $domdoc->getElementById('searchTerm')->nodeValue;
+?>
+```
+
+https://coursesweb.net/php-mysql/getelementbyid-getelementsbytagname
+
+---
