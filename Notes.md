@@ -1,5 +1,3 @@
-# Notes
-
 ## 1. Change text using JavaScript
 
 ```html
