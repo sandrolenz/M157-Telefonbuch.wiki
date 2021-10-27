@@ -36,3 +36,29 @@ Tryit: https://www.w3schools.com/code/tryit.asp?filename=GUZ1C6SAMN7N
 https://coursesweb.net/php-mysql/getelementbyid-getelementsbytagname
 
 ---
+
+## 3. Call PHP from JavaScript using POST
+
+```javascript
+let btn = document.getElementById("btn_search")
+    btn.addEventListener("click", function() {
+        // get input
+        var search = prompt("Suche")
+        console.log("SearchTerm: " + search)
+
+        // call search function
+        fetch("./doSearch.php", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/x-www-form-urlencoded; charset=UTP-8",
+            },
+            body: `search=${search}`
+        })
+        .then((response) => response.text())
+        .then((res) => (document.getElementById("result_raw").innerHTML = res));
+    })
+```
+
+https://sebhastian.com/call-php-function-from-javascript/
+
+---
