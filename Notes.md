@@ -17,7 +17,7 @@ Tryit: https://www.w3schools.com/code/tryit.asp?filename=GUZ1C6SAMN7N
 
 ---
 
-## 2. Use GetElementByID in php
+## 2. Use GetElementByID in php [not used]
 
 ```php
 <?php   $searchTermHTML = '<p id="searchTerm" style="display: none;">Fisher</p>';
